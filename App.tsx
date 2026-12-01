@@ -38,30 +38,33 @@ export default function App() {
           <Berry className="w-full drop-shadow-lg" />
         </div>
       ))}
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6 lg:px-10">
-        <a href="#" aria-label="WB Kids — на главную" className="flex items-baseline tracking-[-2px]"><span className="text-3xl font-extrabold">wb</span><span className="inline-block -rotate-6 text-3xl font-black text-[#faff00]">kids</span><span className="ml-4 hidden border-l border-white/40 pl-4 text-sm font-medium tracking-normal sm:block">Для тех, кто любит играть</span></a>
-        <span className="rounded-full border border-white/40 px-3 py-2 text-xs font-bold tracking-wider sm:px-4">ВНУТРЕННИЙ ТЕСТ</span>
-      </header>
-      <main className="relative mx-auto grid max-w-6xl items-center gap-6 px-6 pb-12 pt-9 min-[37.5rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] min-[37.5rem]:gap-5 min-[37.5rem]:pb-20 md:gap-8 md:pb-24 md:pt-10 lg:px-10">
-        <div className="relative z-10">
-          <div className="mb-6 inline-flex -rotate-3 items-center gap-2 rounded-lg bg-[#faff00] px-3 py-2 text-xs font-extrabold tracking-wider text-[#4d1763]"><span>✦</span> ПРИГЛАШАЕМ В БЕТА-ТЕСТ</div>
-          <h1 className="max-w-xl text-[clamp(36px,5.2vw,68px)] font-black leading-[1.04] tracking-[-2.5px] md:text-[clamp(44px,5.2vw,68px)]">Большой мир.<br/>Маленьким.<br/><span className="text-[#faff00]">Уже в телефоне!</span></h1>
-          <p className="mt-6 max-w-100 text-base leading-relaxed text-white">Знакомьтесь, WB Kids — приложение, где живут детские «хочу!». Попробуйте первыми и помогите нам стать лучше.</p>
-          <a href="#download" className="mt-7 inline-flex min-h-14 items-center gap-7 rounded-2xl bg-white px-6 font-extrabold text-[#bd0054] shadow-lg shadow-[#a6004b]/15 transition hover:-translate-y-1">Хочу попробовать! <span aria-hidden="true">↓</span></a>
-          <div className="mt-4 flex items-center gap-2 text-sm"><span className="h-2 w-2 rounded-full bg-[#eaff45]"/>Бесплатно · Для iOS и Android</div>
-        </div>
+      <main className="relative mx-auto grid max-w-6xl items-center gap-6 px-6 py-12 min-[37.5rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:gap-8 md:py-24 lg:px-10">
+        <h1 className="relative z-10 text-center text-[clamp(2rem,5.2vw,4.25rem)] font-black leading-[1.04] tracking-tight min-[37.5rem]:text-left">
+          Инструкция <span className="block text-[#faff00]">по применению</span>
+        </h1>
         <div aria-label="Иллюстрация приложения WB Kids" role="img" className="relative mx-auto h-68 w-full max-w-100 min-[37.5rem]:h-72 md:h-84 lg:h-100">
           <div className="absolute left-1/2 top-1/2 flex h-100 w-100 -translate-x-1/2 -translate-y-1/2 scale-[0.62] items-center justify-center min-[37.5rem]:scale-[0.56] md:scale-[0.72] lg:scale-100">
-            <div className="absolute h-80 w-80 rounded-full border border-white/25"/><div className="absolute h-100 w-100 rounded-full border border-white/15"/>
-            <span className="absolute -left-3 top-10 z-20 -rotate-12 rounded-2xl bg-[#faff00] px-4 py-3 text-xl font-black text-[#58247f] shadow-xl">Ого, новинка! ✦</span>
+            <div className="absolute h-80 w-80 rounded-full border border-white/25" />
+            <div className="absolute h-100 w-100 rounded-full border border-white/15" />
             <div className="relative h-96 w-55 rotate-9 rounded-[38px] border-[7px] border-[#631344] bg-[#fff0fb] p-3 shadow-[20px_25px_0_#a9004c40]">
-              <div className="absolute left-1/2 top-1 h-5 w-22 -translate-x-1/2 rounded-b-2xl bg-[#631344]"/>
-              <div className="-mx-1 -mt-1 rounded-t-3xl bg-[#ed0065] px-3 pb-5 pt-8 text-center"><span className="text-5xl font-black tracking-[-4px]">wb<span className="text-[#faff00]">kids</span></span><div className="mt-3 rounded-full bg-white py-2 text-left text-xs font-bold tracking-normal text-[#8c28ed]">⌕ Что тебе хочется?</div></div>
-              <div className="mt-3 flex gap-1.5">{['Игрушки','Игры','Творчество'].map((s,i)=><span key={s} className={`rounded-full px-2 py-2 text-[12px] font-bold text-[#592067] ${i===1?'bg-[#b8e2ff]':'bg-[#ffc7e3]'}`}>{s}</span>)}</div>
-              <div className="mt-3 grid grid-cols-2 gap-2">{['🧸','🚙'].map((s,i)=><div key={s} className="overflow-hidden rounded-2xl bg-white"><div className={`flex h-22 items-center justify-center text-5xl ${i?'bg-[#d9edff]':'bg-[#ffe4a9]'}`}>{s}</div><div className="p-2 text-xs font-black text-[#8228e7]">Хочу! ♡</div></div>)}</div>
-              <div className="mt-3 rounded-xl bg-[#9629ff] py-2 text-center text-xl font-black">Мир твоих «хочу!»</div>
+              <div className="absolute left-1/2 top-1 h-5 w-22 -translate-x-1/2 rounded-b-2xl bg-[#631344]" />
+              <div className="-mx-1 -mt-1 flex flex-col items-center rounded-t-3xl bg-[#ed0065] px-3 pb-5 pt-8">
+                <Berry className="w-11 text-[#ff8abd]" />
+                <div className="mt-3 flex h-8 w-full items-center rounded-full bg-white px-3">
+                  <div className="h-1.5 w-20 rounded-full bg-[#eed3ff]" />
+                </div>
+              </div>
+              <div className="mt-3 flex gap-1.5">
+                <div className="h-5 flex-1 rounded-full bg-[#ffc7e3]" />
+                <div className="h-5 flex-1 rounded-full bg-[#b8e2ff]" />
+                <div className="h-5 flex-1 rounded-full bg-[#ffc7e3]" />
+              </div>
+              <div className="mt-3 grid grid-cols-2 gap-2">
+                <div aria-hidden="true" className="flex h-24 items-center justify-center rounded-2xl bg-[#ffe4a9] text-5xl">🧸</div>
+                <div aria-hidden="true" className="flex h-24 items-center justify-center rounded-2xl bg-[#d9edff] text-5xl">🚙</div>
+              </div>
+              <div className="mt-3 h-11 rounded-xl bg-[#9629ff]" />
             </div>
-            <div className="absolute -right-5 bottom-7 z-20 rotate-[-12deg] rounded-[25px] bg-[#9425fa] px-6 py-3 text-4xl font-black shadow-xl">Хочу!<span className="text-[#faff00]"> ♡</span></div>
           </div>
         </div>
       </main>
