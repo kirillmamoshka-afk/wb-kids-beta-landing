@@ -28,6 +28,7 @@ function AppLink({ href, children, dark = false }: { href: string; children: Rea
 }
 export default function App() {
   const [animated, setAnimated] = useState(true);
+  const stickerClassName = `absolute flex w-[clamp(5rem,8vw,7.25rem)] flex-col items-center gap-1 rounded-[1.25rem] bg-white px-2 py-2.5 text-center text-sm font-extrabold leading-tight text-[#29232e] shadow-lg sm:rounded-[1.5rem] sm:text-base ${animated ? 'motion-safe:animate-[float_6s_ease-in-out_infinite]' : ''}`;
   return <div className="min-h-screen overflow-hidden bg-[#fff9fc] text-[#29232e]">
     <section className="relative isolate mx-3 mt-3 max-w-6xl overflow-hidden rounded-[2rem] bg-[#ed0065] text-white sm:mx-6 sm:mt-6 sm:rounded-[3rem] xl:mx-auto">
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_65%_65%,#ff5590_0%,transparent_55%)]" />
@@ -56,11 +57,13 @@ export default function App() {
             fetchPriority="high"
             className="block h-auto w-full"
           />
-          <div aria-hidden="true" className="absolute left-[3%] top-[35%] grid size-[clamp(2.75rem,6.6vw,5.25rem)] -rotate-12 place-items-center rounded-[28%] bg-white p-1.5 sm:p-2 lg:p-3 shadow-lg">
-            <img src={berryImage} alt="" className="h-auto w-full" />
+          <div className={`${stickerClassName} left-[1%] top-[35%] -rotate-6`} style={{ animationDelay: '-1s' }}>
+            <span>Награда</span>
+            <img src={berryImage} alt="" className="size-8 object-contain sm:size-10" />
           </div>
-          <div aria-hidden="true" className="absolute right-[3%] top-[16%] grid size-[clamp(2.75rem,6.6vw,5.25rem)] rotate-9 place-items-center rounded-[28%] bg-white p-1.5 sm:p-2 lg:p-3 shadow-lg">
-            <img src={bagImage} alt="" className="h-auto w-full" />
+          <div className={`${stickerClassName} right-[1%] top-[14%] rotate-6`} style={{ animationDelay: '-3.5s' }}>
+            <img src={bagImage} alt="" className="size-8 object-contain sm:size-10" />
+            <span>Новая покупка!</span>
           </div>
         </figure>
       </main>
