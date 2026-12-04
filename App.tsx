@@ -11,7 +11,7 @@ const links = {
 };
 
 const floatingBerries = [
-  { position: 'left-[2%] top-[54%] w-9 -rotate-25 min-[37.5rem]:top-36 min-[37.5rem]:w-11 lg:left-[3%] lg:top-48 lg:w-15', delay: '0s' },
+  { position: 'left-[2%] top-[54%] w-9 -rotate-25 min-[37.5rem]:top-[13%] min-[37.5rem]:w-11 lg:left-[3%] lg:top-[18%] lg:w-15', delay: '0s' },
   { position: 'right-[7%] top-[46%] w-8 rotate-20 min-[37.5rem]:left-[44%] min-[37.5rem]:right-auto min-[37.5rem]:top-26 lg:top-35 lg:w-11', delay: '-3s' },
   { position: 'right-[4%] bottom-[17%] w-14 rotate-30 min-[37.5rem]:bottom-auto min-[37.5rem]:top-[36%] lg:right-[3%] lg:top-40 lg:w-20', delay: '-6s' },
   { position: 'left-[15%] bottom-[7%] w-12 -rotate-30 min-[37.5rem]:left-[49%] min-[37.5rem]:bottom-8 lg:bottom-12 lg:w-19', delay: '-4s' },
@@ -42,8 +42,8 @@ export default function App() {
         </div>
       ))}
       <main className="relative mx-auto grid max-w-6xl items-center gap-1 px-6 pt-10 pb-3 min-[37.5rem]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] min-[37.5rem]:gap-5 min-[37.5rem]:py-8 lg:gap-8 lg:px-14">
-        <h1 className="relative z-10 text-center text-[clamp(2rem,5.2vw,4.25rem)] font-black leading-[1.04] tracking-tight min-[37.5rem]:text-left">
-          Инструкция <span className="block text-[#faff00]">по применению</span>
+        <h1 className="relative z-10 text-center text-[clamp(1.75rem,4.25vw,3.625rem)] font-black leading-[1.04] tracking-tight min-[37.5rem]:text-left">
+          Инструкция <span className="block text-[#faff00] min-[20rem]:whitespace-nowrap">по применению</span>
         </h1>
         <figure className="relative isolate mx-auto w-full max-w-[31rem]">
           <div aria-hidden="true" className="absolute inset-[18%] -z-10 rounded-full border border-white/25" />
