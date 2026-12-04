@@ -1,4 +1,7 @@
 import { useState } from 'react';
+import heroImage from './wb-kids-hero.webp';
+import bagImage from './wb-kids-bag.webp';
+import berryImage from './wb-kids-berry.webp';
 
 const links = {
   ios: 'https://testflight.apple.com/join/w4Ns1Usr',
@@ -26,7 +29,7 @@ function AppLink({ href, children, dark = false }: { href: string; children: Rea
 export default function App() {
   const [animated, setAnimated] = useState(true);
   return <div className="min-h-screen overflow-hidden bg-[#fff9fc] text-[#29232e]">
-    <section className="relative isolate overflow-hidden bg-[#ed0065] text-white">
+    <section className="relative isolate mx-3 mt-3 max-w-6xl overflow-hidden rounded-[2rem] bg-[#ed0065] text-white sm:mx-6 sm:mt-6 sm:rounded-[3rem] xl:mx-auto">
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_65%_65%,#ff5590_0%,transparent_55%)]" />
       {floatingBerries.map(({ position, delay }) => (
         <div
@@ -38,47 +41,40 @@ export default function App() {
           <Berry className="w-full drop-shadow-lg" />
         </div>
       ))}
-      <main className="relative mx-auto grid max-w-6xl items-center gap-6 px-6 py-12 min-[37.5rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:gap-8 md:py-24 lg:px-10">
+      <main className="relative mx-auto grid max-w-6xl items-center gap-1 px-6 pt-10 pb-3 min-[37.5rem]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] min-[37.5rem]:gap-5 min-[37.5rem]:py-8 lg:gap-8 lg:px-14">
         <h1 className="relative z-10 text-center text-[clamp(2rem,5.2vw,4.25rem)] font-black leading-[1.04] tracking-tight min-[37.5rem]:text-left">
           Инструкция <span className="block text-[#faff00]">по применению</span>
         </h1>
-        <div aria-label="Иллюстрация приложения WB Kids" role="img" className="relative mx-auto h-68 w-full max-w-100 min-[37.5rem]:h-72 md:h-84 lg:h-100">
-          <div className="absolute left-1/2 top-1/2 flex h-100 w-100 -translate-x-1/2 -translate-y-1/2 scale-[0.62] items-center justify-center min-[37.5rem]:scale-[0.56] md:scale-[0.72] lg:scale-100">
-            <div className="absolute h-80 w-80 rounded-full border border-white/25" />
-            <div className="absolute h-100 w-100 rounded-full border border-white/15" />
-            <div className="relative h-96 w-55 rotate-9 rounded-[38px] border-[7px] border-[#631344] bg-[#fff0fb] p-3 shadow-[20px_25px_0_#a9004c40]">
-              <div className="absolute left-1/2 top-1 h-5 w-22 -translate-x-1/2 rounded-b-2xl bg-[#631344]" />
-              <div className="-mx-1 -mt-1 flex flex-col items-center rounded-t-3xl bg-[#ed0065] px-3 pb-5 pt-8">
-                <Berry className="w-11 text-[#ff8abd]" />
-                <div className="mt-3 flex h-8 w-full items-center rounded-full bg-white px-3">
-                  <div className="h-1.5 w-20 rounded-full bg-[#eed3ff]" />
-                </div>
-              </div>
-              <div className="mt-3 flex gap-1.5">
-                <div className="h-5 flex-1 rounded-full bg-[#ffc7e3]" />
-                <div className="h-5 flex-1 rounded-full bg-[#b8e2ff]" />
-                <div className="h-5 flex-1 rounded-full bg-[#ffc7e3]" />
-              </div>
-              <div className="mt-3 grid grid-cols-2 gap-2">
-                <div aria-hidden="true" className="flex h-24 items-center justify-center rounded-2xl bg-[#ffe4a9] text-5xl">🧸</div>
-                <div aria-hidden="true" className="flex h-24 items-center justify-center rounded-2xl bg-[#d9edff] text-5xl">🚙</div>
-              </div>
-              <div className="mt-3 h-11 rounded-xl bg-[#9629ff]" />
-            </div>
+        <figure className="relative isolate mx-auto w-full max-w-[31rem]">
+          <div aria-hidden="true" className="absolute inset-[18%] -z-10 rounded-full border border-white/25" />
+          <div aria-hidden="true" className="absolute inset-[9%] -z-10 rounded-full border border-white/15" />
+          <img
+            src={heroImage}
+            alt="Телефон с городом WB Kids, девочка и корги"
+            width={1300}
+            height={1300}
+            fetchPriority="high"
+            className="block h-auto w-full"
+          />
+          <div aria-hidden="true" className="absolute left-[3%] top-[35%] grid size-[clamp(2.75rem,6.6vw,5.25rem)] -rotate-12 place-items-center rounded-[28%] bg-white p-1.5 sm:p-2 lg:p-3 shadow-lg">
+            <img src={berryImage} alt="" className="h-auto w-full" />
           </div>
-        </div>
+          <div aria-hidden="true" className="absolute right-[3%] top-[16%] grid size-[clamp(2.75rem,6.6vw,5.25rem)] rotate-9 place-items-center rounded-[28%] bg-white p-1.5 sm:p-2 lg:p-3 shadow-lg">
+            <img src={bagImage} alt="" className="h-auto w-full" />
+          </div>
+        </figure>
       </main>
     </section>
     <section id="download" className="relative mx-auto max-w-6xl scroll-mt-6 px-6 pb-14 pt-12 lg:px-10">
       <div className="mb-8 flex flex-wrap items-end justify-between gap-3"><div><p className="mb-2 text-xs font-extrabold tracking-[2px] text-[#8319d1]">НАЧНЁМ ЗНАКОМСТВО?</p><h2 className="text-3xl font-black tracking-tight sm:text-4xl">Ваша платформа — ваш путь</h2></div><p className="text-sm text-[#6e6073]">Пара шагов, и вы с нами</p></div>
       <div className="grid items-stretch gap-5 md:grid-cols-2">
-        <article className="flex flex-col rounded-[28px] border border-[#ecdfeb] bg-white p-6 sm:p-8">
+        <article className="flex flex-col rounded-[2rem] border border-[#ecdfeb] bg-white p-6 sm:rounded-[2.5rem] sm:p-8">
           <div className="flex items-center gap-4"><div className="flex h-15 w-15 items-center justify-center rounded-2xl bg-[#f3edf5]"><Apple/></div><div><h3 className="text-2xl font-extrabold">Для iPhone</h3><p className="mt-1 text-sm text-[#706276]">Через Apple TestFlight</p></div><span className="ml-auto rounded-full bg-[#f3edf5] px-3 py-1 text-xs font-bold">iOS</span></div>
           <p className="mb-6 mt-7 text-sm leading-6 text-[#625768]">Тестовая версия уже ждёт вас в TestFlight.<br/>Установите приложение и присоединяйтесь!</p>
           <div className="flex gap-3 rounded-2xl bg-[#faf5fd] p-4"><span className="text-xl text-[#8d25e8]">ⓘ</span><p className="text-sm leading-6 text-[#625768]">Если TestFlight ещё не установлен, Apple сначала предложит скачать его из App Store.</p></div>
           <div className="mt-auto pt-7"><AppLink href={links.ios} dark>Установить через TestFlight</AppLink><p className="mt-3 text-center text-xs text-[#75647d]">Откроется страница приглашения Apple</p></div>
         </article>
-        <article className="rounded-[28px] border border-[#e9d5fc] bg-[#faf4ff] p-6 sm:p-8">
+        <article className="rounded-[2rem] border border-[#e9d5fc] bg-[#faf4ff] p-6 sm:rounded-[2.5rem] sm:p-8">
           <div className="mb-6 flex items-center gap-4"><div className="flex h-15 w-15 items-center justify-center rounded-2xl bg-white"><Play/></div><div><h3 className="text-2xl font-extrabold">Для Android</h3><p className="mt-1 text-sm text-[#706276]">Через Google Play</p></div><span className="ml-auto rounded-full bg-[#eee1f8] px-3 py-1 text-xs font-bold">Android</span></div>
           <div className="space-y-5">{[
             ['Вступите в группу','На странице группы нажмите «Вступить».','Вступить в группу',links.group],
